@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.10 — 2026-12-28
+
+- Replace the Open repository button in Info & credits with Share app, using the existing share icon and the shared settings-action appearance. Open Android’s share chooser with a plain-text link to the latest downloadable release.
+- Move the repository address below Check for updates. Present it as an underlined, themed text link with the existing localized repository-open accessibility action.
+- Translate Share app into all twenty interface languages, including the exact Italian label CONDIVIDI APP. Keep update checks independent from app sharing and retain existing user data and settings.
+- Refresh News in all twenty languages, the README, distribution metadata, optional information archive and signed update index. Verify native control order, the share preview URL and return navigation without selecting a recipient.
+
 ## 1.10.9 — 2026-11-25
 
 - Preserve a manually paused moment when returning from Location management, the Observatory or other pages. Keep edited spatial settings compatible with the hold; newly edited dates and times stay paused at their new preview instant. Preserve forward/reverse playback rates and the live-time resume rules.

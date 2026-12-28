@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">مشاركة التطبيق</string>
     <string name="open_github_repository">فتح المستودع</string>
     <string name="check_for_updates">التحقق من التحديثات</string>
     <string name="update_available">تحديثات متاحة</string>

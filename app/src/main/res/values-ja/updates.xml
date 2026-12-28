@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">アプリを共有</string>
     <string name="open_github_repository">リポジトリを開く</string>
     <string name="check_for_updates">更新を確認</string>
     <string name="update_available">更新があります</string>

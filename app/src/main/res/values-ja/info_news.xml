@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">最近の変更 · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">位置管理、観測所、その他の画面から戻っても時間の一時停止が維持されます。</string>
-    <string name="info_news_texture_downloads" formatted="false">対蹠点に元の点の記号を表示します。出、入り、最高、最低、通常の点に対応します。</string>
-    <string name="info_news_weather" formatted="false">現在位置の対蹠点には天体のサムネイルを使用し、月の位相も反映します。</string>
-    <string name="info_news_viewer_zoom" formatted="false">画面、撮影画像、パノラマの吹き出しを簡潔にし、天体名と点の名前に対蹠点の記号を添えます。</string>
-    <string name="info_news_settings" formatted="false">CSVと読みやすい表では、各対蹠点を天体名と元の点の名前で識別できます。</string>
-    <string name="info_news_catalog" formatted="false">位置の編集から戻っても、一時停止した時刻と設定済みの早送り・巻き戻し速度が維持されます。</string>
+    <string name="info_news_star_sky" formatted="false">情報とクレジットの「リポジトリを開く」が「アプリを共有」に変わりました。</string>
+    <string name="info_news_texture_downloads" formatted="false">Androidの共有パネルでアプリのダウンロードリンクを送信できます。</string>
+    <string name="info_news_weather" formatted="false">共有したリンクからGitHubで公開されている最新リリースを開けます。</string>
+    <string name="info_news_viewer_zoom" formatted="false">リポジトリのアドレスを「更新を確認」の下に移動しました。</string>
+    <string name="info_news_settings" formatted="false">下線付きのリポジトリアドレスをタップするとGitHubが開きます。</string>
+    <string name="info_news_catalog" formatted="false">新しい操作項目はアプリの全20言語に翻訳されています。</string>
 </resources>

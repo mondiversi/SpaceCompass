@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">UDOSTĘPNIJ APLIKACJĘ</string>
     <string name="open_github_repository">OTWÓRZ REPOZYTORIUM</string>
     <string name="check_for_updates">SPRAWDŹ AKTUALIZACJE</string>
     <string name="update_available">Dostępne aktualizacje</string>

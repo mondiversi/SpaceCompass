@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">החידושים האחרונים · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">הזמן נשאר מושהה בחזרה מניהול המיקום, מהמצפה וממסכים אחרים.</string>
-    <string name="info_news_texture_downloads" formatted="false">הנקודות הנגדיות מקבלות את סמלי נקודת המקור: זריחה, שקיעה, מקסימום, מינימום ונקודות רגילות.</string>
-    <string name="info_news_weather" formatted="false">הנקודות הנגדיות למיקום הנוכחי משתמשות בתמונה הממוזערת של העצם, כולל מופע הירח.</string>
-    <string name="info_news_viewer_zoom" formatted="false">בועות קומפקטיות יותר מציגות את שם העצם והנקודה עם סמל נקודה נגדית בתצוגות, בצילומים ובפנורמות.</string>
-    <string name="info_news_settings" formatted="false">קובצי CSV וטבלאות קריאות מזהים כל נקודה נגדית באמצעות שם העצם ונקודת המקור.</string>
-    <string name="info_news_catalog" formatted="false">בחזרה מעריכת המיקום נשמרים רגע ההשהיה ומהירות הזמן שנקבעה, קדימה או אחורה.</string>
+    <string name="info_news_star_sky" formatted="false">במידע וקרדיטים, שיתוף האפליקציה מחליף את פתיחת המאגר.</string>
+    <string name="info_news_texture_downloads" formatted="false">שלחו את קישור ההורדה של האפליקציה דרך חלונית השיתוף של Android.</string>
+    <string name="info_news_weather" formatted="false">הקישור המשותף פותח את הגרסה העדכנית הזמינה ב-GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">כתובת המאגר נמצאת כעת מתחת לבדיקת עדכונים.</string>
+    <string name="info_news_settings" formatted="false">הקישו על כתובת המאגר המסומנת בקו תחתון כדי לפתוח את GitHub.</string>
+    <string name="info_news_catalog" formatted="false">הפקדים החדשים תורגמו לכל עשרים שפות האפליקציה.</string>
 </resources>

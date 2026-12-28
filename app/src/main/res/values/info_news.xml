@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Latest news · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Paused time stays paused when returning from Location management, the Observatory and other pages.</string>
-    <string name="info_news_texture_downloads" formatted="false">Antipodes inherit their source point symbols: rise, set, maximum, minimum and ordinary points.</string>
-    <string name="info_news_weather" formatted="false">Antipodes of the current position use the object thumbnail, including the Moon’s phase.</string>
-    <string name="info_news_viewer_zoom" formatted="false">More compact bubbles show the object and point name with an antipode symbol in views, captures and panoramas.</string>
-    <string name="info_news_settings" formatted="false">CSV and readable tables identify each antipode with the object and original point names.</string>
-    <string name="info_news_catalog" formatted="false">Returning from Location editing preserves the paused moment and the configured forward or reverse playback speed.</string>
+    <string name="info_news_star_sky" formatted="false">Info &amp; credits now includes SHARE APP in place of Open repository.</string>
+    <string name="info_news_texture_downloads" formatted="false">Send the app’s download link using the Android share panel.</string>
+    <string name="info_news_weather" formatted="false">The shared link opens the latest release available on GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">The repository address is now below Check for updates.</string>
+    <string name="info_news_settings" formatted="false">Tap the underlined repository address to open GitHub.</string>
+    <string name="info_news_catalog" formatted="false">The new controls are translated into all twenty app languages.</string>
 </resources>

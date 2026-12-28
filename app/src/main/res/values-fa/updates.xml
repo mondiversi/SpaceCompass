@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">اشتراک‌گذاری برنامه</string>
     <string name="open_github_repository">باز کردن مخزن</string>
     <string name="check_for_updates">بررسی به‌روزرسانی‌ها</string>
     <string name="update_available">به‌روزرسانی موجود است</string>

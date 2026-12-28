@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Τελευταία νέα · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Ο χρόνος παραμένει σε παύση κατά την επιστροφή από τη διαχείριση τοποθεσίας, το Παρατηρητήριο και άλλες σελίδες.</string>
-    <string name="info_news_texture_downloads" formatted="false">Οι αντίποδες κληρονομούν τα σύμβολα του αρχικού σημείου: ανατολή, δύση, μέγιστο, ελάχιστο και κανονικά σημεία.</string>
-    <string name="info_news_weather" formatted="false">Οι αντίποδες της τρέχουσας θέσης χρησιμοποιούν τη μικρογραφία του αντικειμένου, μαζί με τη φάση της Σελήνης.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Πιο μικρές ετικέτες εμφανίζουν το όνομα αντικειμένου και σημείου με σύμβολο αντίποδα σε προβολές, λήψεις και πανοράματα.</string>
-    <string name="info_news_settings" formatted="false">Τα αρχεία CSV και οι ευανάγνωστοι πίνακες προσδιορίζουν κάθε αντίποδα με το όνομα αντικειμένου και αρχικού σημείου.</string>
-    <string name="info_news_catalog" formatted="false">Μετά την επεξεργασία τοποθεσίας διατηρούνται η στιγμή παύσης και η επιλεγμένη ταχύτητα χρόνου προς τα εμπρός ή πίσω.</string>
+    <string name="info_news_star_sky" formatted="false">Στις Πληροφορίες και συντελεστές, η ΚΟΙΝΟΠΟΙΗΣΗ ΕΦΑΡΜΟΓΗΣ αντικαθιστά το Άνοιγμα αποθετηρίου.</string>
+    <string name="info_news_texture_downloads" formatted="false">Στείλτε τον σύνδεσμο λήψης της εφαρμογής από τον πίνακα κοινοποίησης Android.</string>
+    <string name="info_news_weather" formatted="false">Ο κοινόχρηστος σύνδεσμος ανοίγει την πιο πρόσφατη διαθέσιμη έκδοση στο GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Η διεύθυνση του αποθετηρίου βρίσκεται τώρα κάτω από τον Έλεγχο ενημερώσεων.</string>
+    <string name="info_news_settings" formatted="false">Πατήστε την υπογραμμισμένη διεύθυνση του αποθετηρίου για να ανοίξετε το GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Τα νέα στοιχεία ελέγχου έχουν μεταφραστεί και στις είκοσι γλώσσες της εφαρμογής.</string>
 </resources>

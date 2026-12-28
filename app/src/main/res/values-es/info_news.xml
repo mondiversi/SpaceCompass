@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Últimas novedades · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">El tiempo sigue en pausa al volver de la gestión de ubicaciones, el Observatorio y otras pantallas.</string>
-    <string name="info_news_texture_downloads" formatted="false">Las antípodas heredan los símbolos del punto original: salida, puesta, máximo, mínimo y puntos normales.</string>
-    <string name="info_news_weather" formatted="false">Las antípodas de la posición actual usan la miniatura del objeto, incluida la fase de la Luna.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Bocadillos más compactos muestran los nombres del objeto y del punto con un símbolo de antípoda en vistas, capturas y panorámicas.</string>
-    <string name="info_news_settings" formatted="false">Los archivos CSV y las tablas legibles identifican cada antípoda con los nombres del objeto y del punto original.</string>
-    <string name="info_news_catalog" formatted="false">Al volver de la edición de la ubicación se conservan el instante en pausa y la velocidad configurada, hacia delante o hacia atrás.</string>
+    <string name="info_news_star_sky" formatted="false">En Información y créditos, COMPARTIR APP sustituye a Abrir repositorio.</string>
+    <string name="info_news_texture_downloads" formatted="false">Envía el enlace de descarga de la aplicación con el panel para compartir de Android.</string>
+    <string name="info_news_weather" formatted="false">El enlace compartido abre la última versión disponible en GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">La dirección del repositorio está ahora debajo de Buscar actualizaciones.</string>
+    <string name="info_news_settings" formatted="false">Toca la dirección subrayada del repositorio para abrir GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Los nuevos controles están traducidos a los veinte idiomas de la aplicación.</string>
 </resources>

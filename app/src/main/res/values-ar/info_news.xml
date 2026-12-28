@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">آخر المستجدات · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">يبقى الوقت متوقفًا مؤقتًا عند العودة من إدارة الموقع والمرصد والصفحات الأخرى.</string>
-    <string name="info_news_texture_downloads" formatted="false">ترث النقاط المقابلة رموز نقاطها الأصلية: الشروق والغروب والحد الأقصى والحد الأدنى والنقاط العادية.</string>
-    <string name="info_news_weather" formatted="false">تستخدم النقاط المقابلة للموضع الحالي صورة الجرم المصغرة، بما في ذلك طور القمر.</string>
-    <string name="info_news_viewer_zoom" formatted="false">تعرض فقاعات أصغر اسم الجرم واسم النقطة مع رمز النقطة المقابلة في المشاهد واللقطات والصور البانورامية.</string>
-    <string name="info_news_settings" formatted="false">تحدد ملفات CSV والجداول المقروءة كل نقطة مقابلة باسم الجرم والنقطة الأصلية.</string>
-    <string name="info_news_catalog" formatted="false">عند العودة من تعديل الموقع، تُحفظ لحظة التوقف المؤقت وسرعة الوقت المحددة إلى الأمام أو الخلف.</string>
+    <string name="info_news_star_sky" formatted="false">في المعلومات والشكر، يحل زر مشاركة التطبيق محل فتح المستودع.</string>
+    <string name="info_news_texture_downloads" formatted="false">أرسل رابط تنزيل التطبيق من خلال لوحة المشاركة في Android.</string>
+    <string name="info_news_weather" formatted="false">يفتح الرابط المشترك أحدث إصدار متاح على GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">أصبح عنوان المستودع أسفل البحث عن تحديثات.</string>
+    <string name="info_news_settings" formatted="false">اضغط على عنوان المستودع المسطر لفتح GitHub.</string>
+    <string name="info_news_catalog" formatted="false">تُرجمت عناصر التحكم الجديدة إلى جميع لغات التطبيق العشرين.</string>
 </resources>

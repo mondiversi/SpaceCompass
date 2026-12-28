@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">تازه‌ترین تغییرات · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">هنگام بازگشت از مدیریت مکان، رصدخانه و صفحه‌های دیگر، زمان در حالت مکث می‌ماند.</string>
-    <string name="info_news_texture_downloads" formatted="false">نقاط مقابل نمادهای نقطهٔ اصلی را به ارث می‌برند: طلوع، غروب، بیشینه، کمینه و نقاط عادی.</string>
-    <string name="info_news_weather" formatted="false">نقاط مقابل موقعیت فعلی از تصویر بندانگشتی جرم، از جمله فاز ماه، استفاده می‌کنند.</string>
-    <string name="info_news_viewer_zoom" formatted="false">حباب‌های فشرده‌تر نام جرم و نقطه را با نماد نقطهٔ مقابل در نماها، عکس‌ها و پانوراماها نشان می‌دهند.</string>
-    <string name="info_news_settings" formatted="false">فایل‌های CSV و جدول‌های خوانا هر نقطهٔ مقابل را با نام جرم و نقطهٔ اصلی مشخص می‌کنند.</string>
-    <string name="info_news_catalog" formatted="false">پس از ویرایش مکان، لحظهٔ مکث و سرعت تنظیم‌شدهٔ زمان رو به جلو یا عقب حفظ می‌شود.</string>
+    <string name="info_news_star_sky" formatted="false">در اطلاعات و سپاسگزاری‌ها، اشتراک‌گذاری برنامه جایگزین باز کردن مخزن شده است.</string>
+    <string name="info_news_texture_downloads" formatted="false">پیوند دانلود برنامه را از پنل اشتراک‌گذاری Android بفرستید.</string>
+    <string name="info_news_weather" formatted="false">پیوند به‌اشتراک‌گذاشته‌شده جدیدترین نسخهٔ موجود در GitHub را باز می‌کند.</string>
+    <string name="info_news_viewer_zoom" formatted="false">نشانی مخزن اکنون زیر بررسی به‌روزرسانی‌ها قرار دارد.</string>
+    <string name="info_news_settings" formatted="false">برای باز کردن GitHub روی نشانی زیرخط‌دار مخزن بزنید.</string>
+    <string name="info_news_catalog" formatted="false">کنترل‌های جدید به هر بیست زبان برنامه ترجمه شده‌اند.</string>
 </resources>

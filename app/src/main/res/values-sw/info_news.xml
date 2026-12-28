@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Mambo mapya · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Muda unabaki umesitishwa unaporudi kutoka usimamizi wa eneo, Kituo cha uchunguzi na kurasa nyingine.</string>
-    <string name="info_news_texture_downloads" formatted="false">Nukta za upande wa pili hurithi alama za nukta asili: kuchomoza, kuzama, kiwango cha juu, kiwango cha chini na nukta za kawaida.</string>
-    <string name="info_news_weather" formatted="false">Nukta za upande wa pili za nafasi ya sasa hutumia kijipicha cha kitu, pamoja na awamu ya Mwezi.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Viputo vifupi zaidi huonyesha jina la kitu na nukta pamoja na alama ya nukta ya upande wa pili katika mionekano, picha na panorama.</string>
-    <string name="info_news_settings" formatted="false">Faili za CSV na majedwali yanayosomeka hutambulisha kila nukta ya upande wa pili kwa jina la kitu na nukta asili.</string>
-    <string name="info_news_catalog" formatted="false">Unaporudi kutoka kuhariri eneo, wakati uliositishwa na kasi iliyowekwa ya muda kwenda mbele au nyuma huhifadhiwa.</string>
+    <string name="info_news_star_sky" formatted="false">Katika Taarifa na shukrani, SHIRIKI PROGRAMU inachukua nafasi ya Fungua hazina.</string>
+    <string name="info_news_texture_downloads" formatted="false">Tuma kiungo cha kupakua programu kupitia kidirisha cha kushiriki cha Android.</string>
+    <string name="info_news_weather" formatted="false">Kiungo kinachoshirikiwa hufungua toleo jipya zaidi linalopatikana kwenye GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Anwani ya hazina sasa iko chini ya Tafuta masasisho.</string>
+    <string name="info_news_settings" formatted="false">Gusa anwani ya hazina iliyopigiwa mstari ili kufungua GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Vidhibiti vipya vimetafsiriwa katika lugha zote ishirini za programu.</string>
 </resources>

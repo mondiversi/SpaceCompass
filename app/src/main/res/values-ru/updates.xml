@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">ПОДЕЛИТЬСЯ ПРИЛОЖЕНИЕМ</string>
     <string name="open_github_repository">ОТКРЫТЬ РЕПОЗИТАРИЙ</string>
     <string name="check_for_updates">ПРОВЕРКА ОБНОВЛЕНИЙ</string>
     <string name="update_available">Доступны обновления</string>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">分享应用</string>
     <string name="open_github_repository">打开仓库</string>
     <string name="check_for_updates">检查更新</string>
     <string name="update_available">有可用更新</string>

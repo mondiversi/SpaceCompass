@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Ultime novità · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Il tempo resta in pausa tornando da Gestione location, Osservatorio e altre schermate.</string>
-    <string name="info_news_texture_downloads" formatted="false">Gli antipodi ereditano i simboli del punto originale: sorge, tramonta, massimo, minimo e punti normali.</string>
-    <string name="info_news_weather" formatted="false">Gli antipodi della posizione attuale usano la miniatura dell’oggetto, compresa la fase della Luna.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Fumetti più compatti con nome dell’oggetto, nome del punto e simbolo dell’antipodo nelle viste, negli scatti e nelle panoramiche.</string>
-    <string name="info_news_settings" formatted="false">CSV e tabelle leggibili identificano ogni antipodo con il nome dell’oggetto e del punto originale.</string>
-    <string name="info_news_catalog" formatted="false">Tornando da Gestione location si mantengono il momento in pausa e la velocità impostata, in avanti o all’indietro.</string>
+    <string name="info_news_star_sky" formatted="false">In Info e crediti, CONDIVIDI APP sostituisce Apri repository.</string>
+    <string name="info_news_texture_downloads" formatted="false">Invia il link per scaricare l’app con il pannello di condivisione Android.</string>
+    <string name="info_news_weather" formatted="false">Il link condiviso apre l’ultima release disponibile su GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">L’indirizzo della repository si trova sotto Cerca aggiornamenti.</string>
+    <string name="info_news_settings" formatted="false">Tocca l’indirizzo sottolineato della repository per aprire GitHub.</string>
+    <string name="info_news_catalog" formatted="false">I nuovi comandi sono tradotti in tutte le venti lingue dell’app.</string>
 </resources>

@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Neuigkeiten · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Die Zeit bleibt beim Zurückkehren aus der Standortverwaltung, dem Observatorium und anderen Seiten angehalten.</string>
-    <string name="info_news_texture_downloads" formatted="false">Antipoden übernehmen die Symbole ihres Ursprungspunkts: Aufgang, Untergang, Maximum, Minimum und normale Punkte.</string>
-    <string name="info_news_weather" formatted="false">Antipoden der aktuellen Position verwenden das Objektvorschaubild, einschließlich der Mondphase.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Kompaktere Sprechblasen zeigen Objekt- und Punktnamen mit einem Antipodensymbol in Ansichten, Aufnahmen und Panoramen.</string>
-    <string name="info_news_settings" formatted="false">CSV-Dateien und lesbare Tabellen kennzeichnen jeden Antipoden mit Objekt- und Ursprungspunktnamen.</string>
-    <string name="info_news_catalog" formatted="false">Beim Zurückkehren aus der Standortbearbeitung bleiben der angehaltene Zeitpunkt und die eingestellte Vorwärts- oder Rückwärtsgeschwindigkeit erhalten.</string>
+    <string name="info_news_star_sky" formatted="false">Unter Info und Mitwirkende ersetzt APP TEILEN die Aktion Repository öffnen.</string>
+    <string name="info_news_texture_downloads" formatted="false">Sende den Downloadlink der App über das Android-Freigabemenü.</string>
+    <string name="info_news_weather" formatted="false">Der geteilte Link öffnet die neueste auf GitHub verfügbare Version.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Die Repository-Adresse steht jetzt unter Nach Updates suchen.</string>
+    <string name="info_news_settings" formatted="false">Tippe auf die unterstrichene Repository-Adresse, um GitHub zu öffnen.</string>
+    <string name="info_news_catalog" formatted="false">Die neuen Bedienelemente sind in alle zwanzig App-Sprachen übersetzt.</string>
 </resources>

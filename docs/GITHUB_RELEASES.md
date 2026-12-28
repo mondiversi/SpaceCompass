@@ -2,8 +2,8 @@
 
 Space Compass is distributed as a signed APK through
 [GitHub Releases](https://github.com/mondiversi/SpaceCompass/releases).
-The current stable release is **1.10.9**, tagged **v1.10.9**, application ID
-`me.mondiversi.spacecompass`, Android version name **1.10.9**, version code **88**,
+The current stable release is **1.10.10**, tagged **v1.10.10**, application ID
+`me.mondiversi.spacecompass`, Android version name **1.10.10**, version code **89**,
 minimum Android API 26. The three-part tag/version name retains compatibility with
 the signed update protocol used since preview 0.1.2.
 

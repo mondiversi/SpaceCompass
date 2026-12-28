@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">हाल के बदलाव · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">स्थान प्रबंधन, वेधशाला और अन्य पृष्ठों से लौटने पर समय रुका रहता है।</string>
-    <string name="info_news_texture_downloads" formatted="false">प्रतिमुख बिंदु अपने मूल बिंदु के चिह्न अपनाते हैं: उदय, अस्त, अधिकतम, न्यूनतम और सामान्य बिंदु।</string>
-    <string name="info_news_weather" formatted="false">वर्तमान स्थिति के प्रतिमुख बिंदु पिंड का थंबनेल दिखाते हैं, जिसमें चंद्रमा की कला भी शामिल है।</string>
-    <string name="info_news_viewer_zoom" formatted="false">अधिक संक्षिप्त बुलबुले दृश्यों, चित्रों और पैनोरामा में पिंड तथा बिंदु के नाम के साथ प्रतिमुख चिह्न दिखाते हैं।</string>
-    <string name="info_news_settings" formatted="false">CSV और पठनीय तालिकाएँ प्रत्येक प्रतिमुख बिंदु को पिंड तथा मूल बिंदु के नाम से पहचानती हैं।</string>
-    <string name="info_news_catalog" formatted="false">स्थान संपादन से लौटने पर रुका हुआ क्षण और समय की चुनी गई आगे या पीछे की गति बनी रहती है।</string>
+    <string name="info_news_star_sky" formatted="false">जानकारी और श्रेय में अब रिपॉज़िटरी खोलें की जगह ऐप साझा करें है।</string>
+    <string name="info_news_texture_downloads" formatted="false">Android के साझाकरण पैनल से ऐप डाउनलोड करने का लिंक भेजें।</string>
+    <string name="info_news_weather" formatted="false">साझा किया गया लिंक GitHub पर उपलब्ध नवीनतम संस्करण खोलता है।</string>
+    <string name="info_news_viewer_zoom" formatted="false">रिपॉज़िटरी का पता अब अपडेट जाँचें के नीचे है।</string>
+    <string name="info_news_settings" formatted="false">GitHub खोलने के लिए रिपॉज़िटरी के रेखांकित पते पर टैप करें।</string>
+    <string name="info_news_catalog" formatted="false">नए नियंत्रण ऐप की सभी बीस भाषाओं में अनूदित हैं।</string>
 </resources>

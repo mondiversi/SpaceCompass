@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">ΚΟΙΝΟΠΟΙΗΣΗ ΕΦΑΡΜΟΓΗΣ</string>
     <string name="open_github_repository">ΑΝΟΙΞΤΕ ΑΠΟΘΗΚΕΥΤΙΚΟ</string>
     <string name="check_for_updates">ΕΛΕΓΞΤΕ ΓΙΑ ΕΝΗΜΕΡΩΣΕΙΣ</string>
     <string name="update_available">Διαθέσιμες ενημερώσεις</string>

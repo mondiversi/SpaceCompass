@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">APP DELEN</string>
     <string name="open_github_repository">REPOSITORY OPENEN</string>
     <string name="check_for_updates">NAAR UPDATES ZOEKEN</string>
     <string name="update_available">Updates beschikbaar</string>

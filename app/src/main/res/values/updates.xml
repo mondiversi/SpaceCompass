@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">SHARE APP</string>
     <string name="open_github_repository">OPEN REPOSITORY</string>
     <string name="check_for_updates">CHECK FOR UPDATES</string>
     <string name="update_available">Updates available</string>

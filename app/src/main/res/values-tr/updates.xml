@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">UYGULAMAYI PAYLAŞ</string>
     <string name="open_github_repository">AÇIK DEPO</string>
     <string name="check_for_updates">GÜNCELLEMELERİ KONTROL EDİN</string>
     <string name="update_available">Güncellemeler mevcut</string>

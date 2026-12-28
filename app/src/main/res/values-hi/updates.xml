@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">ऐप साझा करें</string>
     <string name="open_github_repository">ओपन रPOSITORY</string>
     <string name="check_for_updates">अपडेट्स के लिए जाँच करें</string>
     <string name="update_available">अपडेट उपलब्ध हैं</string>

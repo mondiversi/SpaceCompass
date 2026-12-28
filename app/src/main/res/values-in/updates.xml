@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">BAGIKAN APLIKASI</string>
     <string name="open_github_repository">BUKA REPOSITORI</string>
     <string name="check_for_updates">PERIKSA PEMBARUAN</string>
     <string name="update_available">Pembaruan tersedia</string>

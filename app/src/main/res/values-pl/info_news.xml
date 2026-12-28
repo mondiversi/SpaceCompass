@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Ostatnie nowości · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Czas pozostaje wstrzymany po powrocie z zarządzania lokalizacją, Obserwatorium i innych ekranów.</string>
-    <string name="info_news_texture_downloads" formatted="false">Antypody dziedziczą symbole punktu źródłowego: wschodu, zachodu, maksimum, minimum i zwykłych punktów.</string>
-    <string name="info_news_weather" formatted="false">Antypody bieżącej pozycji używają miniatury obiektu, z uwzględnieniem fazy Księżyca.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Mniejsze dymki pokazują nazwę obiektu i punktu oraz symbol antypodu w widokach, zdjęciach i panoramach.</string>
-    <string name="info_news_settings" formatted="false">Pliki CSV i czytelne tabele identyfikują każdy antypod nazwą obiektu i punktu źródłowego.</string>
-    <string name="info_news_catalog" formatted="false">Po powrocie z edycji lokalizacji zachowane są wstrzymana chwila oraz ustawiona prędkość odtwarzania do przodu lub wstecz.</string>
+    <string name="info_news_star_sky" formatted="false">W Informacjach i podziękowaniach UDOSTĘPNIJ APLIKACJĘ zastępuje Otwórz repozytorium.</string>
+    <string name="info_news_texture_downloads" formatted="false">Wyślij łącze do pobrania aplikacji przez panel udostępniania Androida.</string>
+    <string name="info_news_weather" formatted="false">Udostępnione łącze otwiera najnowsze wydanie dostępne w GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Adres repozytorium znajduje się teraz pod opcją Sprawdź aktualizacje.</string>
+    <string name="info_news_settings" formatted="false">Dotknij podkreślonego adresu repozytorium, aby otworzyć GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Nowe elementy sterujące przetłumaczono na wszystkie dwadzieścia języków aplikacji.</string>
 </resources>

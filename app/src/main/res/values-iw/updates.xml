@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">שיתוף האפליקציה</string>
     <string name="open_github_repository">פתח מאגר</string>
     <string name="check_for_updates">בדוק לעדכונים</string>
     <string name="update_available">עדכונים זמינים</string>

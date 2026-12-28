@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Dernières nouveautés · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Le temps reste en pause au retour de la gestion des lieux, de l’Observatoire et des autres pages.</string>
-    <string name="info_news_texture_downloads" formatted="false">Les antipodes reprennent les symboles de leur point d’origine : lever, coucher, maximum, minimum et points ordinaires.</string>
-    <string name="info_news_weather" formatted="false">Les antipodes de la position actuelle utilisent la miniature de l’objet, y compris la phase de la Lune.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Des bulles plus compactes affichent les noms de l’objet et du point avec un symbole d’antipode dans les vues, captures et panoramas.</string>
-    <string name="info_news_settings" formatted="false">Les fichiers CSV et les tableaux lisibles identifient chaque antipode par les noms de l’objet et du point d’origine.</string>
-    <string name="info_news_catalog" formatted="false">Au retour de la modification du lieu, l’instant en pause et la vitesse choisie, en avant ou en arrière, sont conservés.</string>
+    <string name="info_news_star_sky" formatted="false">Dans Infos et crédits, PARTAGER L’APPLICATION remplace Ouvrir le dépôt.</string>
+    <string name="info_news_texture_downloads" formatted="false">Envoyez le lien de téléchargement de l’application avec le panneau de partage Android.</string>
+    <string name="info_news_weather" formatted="false">Le lien partagé ouvre la dernière version disponible sur GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">L’adresse du dépôt se trouve maintenant sous Rechercher des mises à jour.</string>
+    <string name="info_news_settings" formatted="false">Touchez l’adresse soulignée du dépôt pour ouvrir GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Les nouvelles commandes sont traduites dans les vingt langues de l’application.</string>
 </resources>

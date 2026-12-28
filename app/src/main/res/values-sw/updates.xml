@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">SHIRIKI PROGRAMU</string>
     <string name="open_github_repository">FUNGUA HAZINA</string>
     <string name="check_for_updates">ANGALIA KWA USASISHAJI</string>
     <string name="update_available">Masasisho yanapatikana</string>

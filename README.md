@@ -8,8 +8,8 @@ paths, inspect reference facts and view textured models. Space Compass is a stan
 
 ## Download and install
 
-Download **space-compass-1.10.9.apk** from the
-[Space Compass 1.10.9 release](https://github.com/mondiversi/SpaceCompass/releases/tag/v1.10.9).
+Download **space-compass-1.10.10.apk** from the
+[Space Compass 1.10.10 release](https://github.com/mondiversi/SpaceCompass/releases/tag/v1.10.10).
 Android 8.0 or newer is required. Open the APK and follow Android's installation
 prompts; allow installation for your browser or file manager if requested.
 
@@ -110,6 +110,7 @@ See Space Compass in portrait and landscape, by day and by night. These English 
 - **Capture the view.** Take a camera photo with celestial overlays, capture the visible Sky or Globe, or generate a complete panorama. Export the frame, panorama or both; choose grids, opacity and labels and use the colour legend to identify each object's path.
 - **Share your sky setup.** Export a Scene with selected objects, dated comparisons, orbit points and Antipodes. Include Location when needed, and choose whether automatic place and time values should be fixed at export. Load it to restore the view. A paused Scene preserves the held date and time.
 - **Save and share your findings.** Export images, CSV spreadsheets and readable tables from captures, daily paths and the Observatory. Choose your language and units or international formatting, and control how much location information to include.
+- **Share Space Compass.** Send the latest download link directly from **Info & credits → Share app**, using Android’s share panel. The GitHub repository remains available as a text link below Check for updates.
 - **Browse 9,999 objects.** Discover planets, moons, stars, constellations, galaxies, spacecraft and more. Search, filter and sort the catalogue, mark favourites and choose what appears in your sky.
 - **Take a closer look in the Observatory.** Explore images and interactive models, lunar phases, object facts and spatial context. Compare estimated travel times at different speeds, from walking to light speed and fictional warp speeds.
 - **Add reference points.** Show celestial guide lines, the poles, zenith and nadir, or display the opposite directions of your selected points with Antipodes.
@@ -126,7 +127,7 @@ safety or navigation instrument.
 ## Build and checks
 
 The application ID is `me.mondiversi.spacecompass`. This source builds version
-**1.10.9**, with Android/update identity `1.10.9` and version code **88**.
+**1.10.10**, with Android/update identity `1.10.10` and version code **89**.
 This preserves the three-part update protocol used by existing preview installations.
 The app stores its preferences and caches privately.
 
@@ -184,7 +185,7 @@ Capture the visible frame in **Sky** or **Globe**, or switch to a complete panor
 
 ## Data and graphics packages
 
-Release 1.10.9 includes **9,999 selectable objects**, and an optional reference-information archive.
+Release 1.10.10 includes **9,999 selectable objects**, and an optional reference-information archive.
 All descriptive data and translations remain inside the APK. Scientific limits and provenance are in the
 [catalogue sources](docs/CATALOG_9999.md) and [canonical source catalogue](catalogue/README.md).
 

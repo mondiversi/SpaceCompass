@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Последние новости · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">Время остаётся на паузе при возвращении из управления местоположением, Обсерватории и других экранов.</string>
-    <string name="info_news_texture_downloads" formatted="false">Антиподы наследуют символы исходной точки: восхода, захода, максимума, минимума и обычных точек.</string>
-    <string name="info_news_weather" formatted="false">Антиподы текущего положения используют миниатюру объекта с учётом фазы Луны.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Более компактные подписи показывают название объекта и точки со значком антипода в видах, снимках и панорамах.</string>
-    <string name="info_news_settings" formatted="false">В CSV и читаемых таблицах каждый антипод обозначается названием объекта и исходной точки.</string>
-    <string name="info_news_catalog" formatted="false">После редактирования местоположения сохраняются момент паузы и выбранная скорость времени вперёд или назад.</string>
+    <string name="info_news_star_sky" formatted="false">В разделе информации и благодарностей ПОДЕЛИТЬСЯ ПРИЛОЖЕНИЕМ заменяет Открыть репозиторий.</string>
+    <string name="info_news_texture_downloads" formatted="false">Отправляйте ссылку для скачивания приложения через панель обмена Android.</string>
+    <string name="info_news_weather" formatted="false">Отправленная ссылка открывает последний доступный выпуск на GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Адрес репозитория теперь находится под пунктом Проверить обновления.</string>
+    <string name="info_news_settings" formatted="false">Нажмите на подчёркнутый адрес репозитория, чтобы открыть GitHub.</string>
+    <string name="info_news_catalog" formatted="false">Новые элементы управления переведены на все двадцать языков приложения.</string>
 </resources>

@@ -49,9 +49,9 @@ android {
         applicationId = "me.mondiversi.spacecompass"
         minSdk = 26
         targetSdk = 37
-        versionCode = 88
-        versionName = "1.10.9"
-        buildConfigField("String", "DISPLAY_VERSION", "\"1.10.9\"")
+        versionCode = 89
+        versionName = "1.10.10"
+        buildConfigField("String", "DISPLAY_VERSION", "\"1.10.10\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {

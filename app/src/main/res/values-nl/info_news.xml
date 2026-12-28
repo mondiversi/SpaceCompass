@@ -1,9 +1,9 @@
 <resources>
     <string name="info_news_title">Laatste nieuws · %1$s</string>
-    <string name="info_news_star_sky" formatted="false">De tijd blijft gepauzeerd bij terugkeer uit locatiebeheer, het Observatorium en andere pagina’s.</string>
-    <string name="info_news_texture_downloads" formatted="false">Antipoden nemen de symbolen van hun bronpunt over: opkomst, ondergang, maximum, minimum en gewone punten.</string>
-    <string name="info_news_weather" formatted="false">Antipoden van de huidige positie gebruiken de objectminiatuur, inclusief de maanfase.</string>
-    <string name="info_news_viewer_zoom" formatted="false">Compactere tekstballonnen tonen de object- en puntnaam met een antipodensymbool in weergaven, opnamen en panorama’s.</string>
-    <string name="info_news_settings" formatted="false">CSV-bestanden en leesbare tabellen vermelden bij elke antipode de naam van het object en het oorspronkelijke punt.</string>
-    <string name="info_news_catalog" formatted="false">Bij terugkeer uit de locatiebewerking blijven het gepauzeerde moment en de ingestelde voorwaartse of achterwaartse snelheid behouden.</string>
+    <string name="info_news_star_sky" formatted="false">In Info en credits vervangt APP DELEN de knop Repository openen.</string>
+    <string name="info_news_texture_downloads" formatted="false">Verstuur de downloadlink van de app via het Android-deelvenster.</string>
+    <string name="info_news_weather" formatted="false">De gedeelde link opent de nieuwste beschikbare release op GitHub.</string>
+    <string name="info_news_viewer_zoom" formatted="false">Het repositoryadres staat nu onder Controleren op updates.</string>
+    <string name="info_news_settings" formatted="false">Tik op het onderstreepte repositoryadres om GitHub te openen.</string>
+    <string name="info_news_catalog" formatted="false">De nieuwe bedieningselementen zijn vertaald in alle twintig app-talen.</string>
 </resources>

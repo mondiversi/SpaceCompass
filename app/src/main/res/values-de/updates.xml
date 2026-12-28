@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="share_app">APP TEILEN</string>
     <string name="open_github_repository">REPOSITORY ÖFFNEN</string>
     <string name="check_for_updates">NACH UPDATES SUCHEN</string>
     <string name="update_available">Updates verfügbar</string>
